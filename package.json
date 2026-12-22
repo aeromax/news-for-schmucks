@@ -22,7 +22,7 @@
     "node-fetch": "^3.3.2",
     "openai": "^5.19.1",
     "@mozilla/readability": "^0.4.4",
-    "jsdom": "^24.1.0"
+    "jsdom": "^31.3.0"
   },
   "devDependencies": {
     "serve": "^14.2.4"
